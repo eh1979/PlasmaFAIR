@@ -17,8 +17,4 @@ plt.axis("equal")
 plt.xlabel("R [m]")
 plt.ylabel("Z [m]")
 
-Figures = r'./Figures'
-if not os.path.exists(Figures):
-    os.makedirs(Figures)
-
-plt.savefig("Figures/miller.png")
+plt.savefig("miller.png")
