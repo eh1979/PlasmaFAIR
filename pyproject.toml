@@ -7,7 +7,11 @@ authors = [
     { name = "Elodie", email = "elodie.k.hill@gmail.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pytest>=9.2.0",
+]
 
 [project.scripts]
 miller-project = "miller_project:main"
